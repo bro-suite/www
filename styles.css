@@ -20,3 +20,11 @@
 @media(max-width:560px){.strip-grid{grid-template-columns:1fr;gap:14px}.calc-art{min-height:285px}.calc-art-inner img{width:115px;height:115px}.format-wall{padding:20px}.format-wall span{min-height:75px}.install-card{padding:25px}.product-page .feature-grid article{min-height:0}.product-page .actions{gap:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .compact-product{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.compact-product h2{font-size:clamp(32px,4vw,50px);margin:16px 0}.compact-product h3{font-size:25px;margin:0 0 12px}.compact-product p{color:#666171;line-height:1.7}.product-page .product-closing{margin-top:75px}@media(max-width:850px){.compact-product{grid-template-columns:1fr;gap:25px}}
+
+.chrome-address{display:flex;align-items:stretch;gap:8px;margin:12px 0 5px;padding:5px;background:#f4f0fb;border:1px solid #e4dbf2;border-radius:12px}
+.chrome-address input{min-width:0;flex:1;padding:9px 10px;border:0;background:transparent;color:#43365a;font:600 13px ui-monospace,SFMono-Regular,Consolas,monospace}
+.chrome-address button{flex:none;padding:9px 14px;border:0;border-radius:8px;background:var(--purple);color:white;font:700 13px 'DM Sans',system-ui,sans-serif;cursor:pointer}
+.chrome-address button:hover{background:#4e22b9}
+.chrome-address button:focus-visible,.chrome-address input:focus-visible{outline:3px solid #d39226;outline-offset:2px}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:390px){.chrome-address{flex-wrap:wrap}.chrome-address input{width:100%;flex-basis:100%}.chrome-address button{width:100%}}

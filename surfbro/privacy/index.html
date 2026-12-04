@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SurfBro Privacy Policy</title><meta name="description" content="SurfBro collects no data. Privacy policy for the SurfBro Chrome extension.">
+<style>
+:root{color-scheme:light dark;--bg:#f6f9fb;--card:#fff;--text:#0f2230;--muted:#5b7080;--accent:#0e9fb2;--line:#e3eaef}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1820;--card:#14232d;--text:#e6f2f7;--muted:#8ea3b1;--accent:#2fd0e3;--line:#223744}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 22px 70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px 30px}
+h1{font-size:30px;line-height:1.2;margin:0 0 6px} h2{font-size:19px;margin:28px 0 6px}
+a{color:var(--accent)} code{font-size:.9em;background:rgba(127,127,127,.12);padding:1px 5px;border-radius:5px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:20px;text-decoration:none;color:inherit;font-weight:700;font-size:18px}
+.top img{width:40px;height:40px} footer{color:var(--muted);font-size:14px;margin-top:24px;text-align:center}
+</style></head><body><main>
+<a class="top" href="../"><img src="../surfbro-icon.png" alt="">SurfBro</a>
+<div class="card">
+<h1>SurfBro Privacy Policy</h1>
+<p><em>Effective date: 4 December 2026</em> · Published at <a href="https://brosuite.net/surfbro/privacy/">https://brosuite.net/surfbro/privacy/</a></p>
+<p>SurfBro ("the extension") is a Chrome extension from BroSuite. This policy explains how SurfBro handles data.</p>
+<h2>The short version</h2>
+<p><strong>SurfBro collects no data.</strong> No servers, no accounts, no analytics, no telemetry, no ads, no tracking. Nothing you do in your browser is sent to BroSuite or anyone else.</p>
+<h2>What SurfBro processes – locally only</h2>
+<p>To do its job, SurfBro works on your device with:</p>
+<ul>
+<li><strong>URLs of pages and links</strong>, to remove tracking parameters and unwrap redirect links. Mostly done by Chrome's built-in rule engine; SurfBro does not log or store URLs.</li>
+<li><strong>Page elements</strong>, to reject cookie banners, hide ad slots and elements you chose to hide, and stop unwanted pop-ups and redirects.</li>
+<li><strong>Network requests</strong>, which Chrome matches against the bundled EasyList/EasyPrivacy filter rules. SurfBro does not see request contents.</li>
+</ul>
+<p>None of this leaves your device and none of it is stored, except as described below.</p>
+<h2>What SurfBro stores on your device</h2>
+<p>In Chrome's local extension storage (<code>chrome.storage.local</code>), never synced or transmitted:</p>
+<ul>
+<li>your settings (feature switches, theme, Tab Guard mode),</li>
+<li>site names you added as exceptions or set per-site options for,</li>
+<li>custom URL parameters and CSS selectors you chose to hide,</li>
+<li><strong>numeric counters</strong> (e.g. "1,234 ads blocked"). Up to 500 activity records per day include event type, time, count and site hostname. No full URLs or page titles are stored.</li>
+</ul>
+<p>The "Pause" list is cleared when Chrome restarts, and per-tab counters are discarded when the tab closes. You can reset statistics in Settings, and removing the extension deletes everything.</p>
+<h2>Permissions</h2>
+<p>SurfBro requests only the permissions needed for its features (see the Chrome Web Store listing). The optional "Complete statistics" permission is used solely to count blocked requests on all tabs; matched rule categories and event times are stored with site hostnames in the local activity log.</p>
+<h2>Network requests</h2>
+<p>SurfBro makes <strong>no network requests</strong> of its own. Filter lists are bundled with the extension and updated through Chrome Web Store updates.</p>
+<h2>Third parties</h2>
+<p>SurfBro does not share, sell or transfer any data. There are no third-party SDKs or services in the extension.</p>
+<h2>Children</h2>
+<p>SurfBro collects no personal information from anyone, including children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+<h2>Contact</h2>
+<p>Questions: see <a href="https://brosuite.net/surfbro/#support">https://brosuite.net/surfbro/#support</a></p>
+</div>
+<footer>© 2026 BroSuite · <a href="../">SurfBro</a></footer>
+</main></body></html>

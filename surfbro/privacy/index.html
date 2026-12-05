@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SurfBro Privacy Policy</title><meta name="description" content="SurfBro collects no data. Privacy policy for the SurfBro Chrome extension.">
+<title>SurfBro Privacy Policy</title><meta name="description" content="SurfBro keeps activity data locally on your device. Privacy policy for the SurfBro Chrome extension.">
 <style>
 :root{color-scheme:light dark;--bg:#f6f9fb;--card:#fff;--text:#0f2230;--muted:#5b7080;--accent:#0e9fb2;--line:#e3eaef}
 @media (prefers-color-scheme:dark){:root{--bg:#0d1820;--card:#14232d;--text:#e6f2f7;--muted:#8ea3b1;--accent:#2fd0e3;--line:#223744}}
@@ -15,35 +15,19 @@ a{color:var(--accent)} code{font-size:.9em;background:rgba(127,127,127,.12);padd
 <a class="top" href="../"><img src="../surfbro-icon.png" alt="">SurfBro</a>
 <div class="card">
 <h1>SurfBro Privacy Policy</h1>
-<p><em>Effective date: 4 December 2026</em> · Published at <a href="https://brosuite.net/surfbro/privacy/">https://brosuite.net/surfbro/privacy/</a></p>
+<p><em>Effective date: 5 December 2026</em> · Published at <a href="https://brosuite.net/surfbro/privacy/">https://brosuite.net/surfbro/privacy/</a></p>
 <p>SurfBro ("the extension") is a Chrome extension from BroSuite. This policy explains how SurfBro handles data.</p>
-<h2>The short version</h2>
-<p><strong>SurfBro collects no data.</strong> No servers, no accounts, no analytics, no telemetry, no ads, no tracking. Nothing you do in your browser is sent to BroSuite or anyone else.</p>
-<h2>What SurfBro processes – locally only</h2>
-<p>To do its job, SurfBro works on your device with:</p>
-<ul>
-<li><strong>URLs of pages and links</strong>, to remove tracking parameters and unwrap redirect links. Mostly done by Chrome's built-in rule engine; SurfBro does not log or store URLs.</li>
-<li><strong>Page elements</strong>, to reject cookie banners, hide ad slots and elements you chose to hide, and stop unwanted pop-ups and redirects.</li>
-<li><strong>Network requests</strong>, which Chrome matches against the bundled EasyList/EasyPrivacy filter rules. SurfBro does not see request contents.</li>
-</ul>
-<p>None of this leaves your device and none of it is stored, except as described below.</p>
-<h2>What SurfBro stores on your device</h2>
-<p>In Chrome's local extension storage (<code>chrome.storage.local</code>), never synced or transmitted:</p>
-<ul>
-<li>your settings (feature switches, theme, Tab Guard mode),</li>
-<li>site names you added as exceptions or set per-site options for,</li>
-<li>custom URL parameters and CSS selectors you chose to hide,</li>
-<li><strong>numeric counters</strong> (e.g. "1,234 ads blocked"). Up to 500 activity records per day include event type, time, count and site hostname. No full URLs or page titles are stored.</li>
-</ul>
-<p>The "Pause" list is cleared when Chrome restarts, and per-tab counters are discarded when the tab closes. You can reset statistics in Settings, and removing the extension deletes everything.</p>
+<h2>Information SurfBro processes</h2>
+<p>SurfBro 1.0.11 processes browsing information locally in Chrome to provide its features. This includes web history and user activity in the sense of page and link URLs, visited site names and events generated as you browse; it does not need to read Chrome's browsing history database. SurfBro also accesses website content and page elements to handle cookie banners, hide elements, clean links and help prevent unwanted tabs and redirects. Chrome matches network requests against bundled filtering rules.</p>
+<h2>Local storage and deletion</h2>
+<p>Chrome's local extension storage holds your settings, site exceptions and per-site options, custom URL parameters and hidden-element selectors, as well as statistics. The activity log records event types, times, counts and site hostnames; some events also include details such as removed parameter names, destination hostnames or matched rule identifiers. It keeps up to 500 records per day; records are grouped by day and are not automatically deleted after a fixed number of days.</p>
+<p>Temporary per-tab information is kept in session storage and removed when the tab closes. The pause list is cleared when Chrome restarts. In Settings you can clear the activity log and reset statistics separately. Removing the extension removes its Chrome extension storage. Copies or downloaded reports must be deleted separately from the clipboard, downloads or other places where you saved or shared them.</p>
+<h2>Diagnostic reports</h2>
+<p>You can manually copy or download a diagnostic report for a selected day. It can contain your browser and extension version, settings, pause list, statistics, activity records and matched filtering rules. Site names, times and settings can reveal sensitive information about your browsing. Review a report before sharing it; copying, saving or sending it is under your control.</p>
+<h2>Connections and sharing</h2>
+<p>SurfBro's bundled filtering rules are updated with the extension. The extension does not automatically send its local activity log or diagnostic reports to BroSuite. If you choose to send a report to someone, that recipient will receive its contents; their handling of it is separate from local processing by the extension.</p>
 <h2>Permissions</h2>
-<p>SurfBro requests only the permissions needed for its features (see the Chrome Web Store listing). The optional "Complete statistics" permission is used solely to count blocked requests on all tabs; matched rule categories and event times are stored with site hostnames in the local activity log.</p>
-<h2>Network requests</h2>
-<p>SurfBro makes <strong>no network requests</strong> of its own. Filter lists are bundled with the extension and updated through Chrome Web Store updates.</p>
-<h2>Third parties</h2>
-<p>SurfBro does not share, sell or transfer any data. There are no third-party SDKs or services in the extension.</p>
-<h2>Children</h2>
-<p>SurfBro collects no personal information from anyone, including children.</p>
+<p>SurfBro requests access to sites and Chrome APIs for its features. The optional “Complete statistics” permission allows SurfBro to count matched requests across tabs and record available rule information in the local activity log.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published at this address with a new effective date.</p>
 <h2>Contact</h2>
